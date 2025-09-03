@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>好健康診所 - 認識失智症與預防策略</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+        }
+        /* Custom aspect ratio for video embeds if tailwind plugin is not available */
+        .aspect-video {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%; /* 16:9 ratio */
+        }
+        .aspect-video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto max-w-4xl p-4 sm:p-6 md:p-8">
+        
+        <!-- Header -->
+        <header class="text-center mb-8 md:mb-12">
+            <div class="flex justify-center items-center gap-3">
+                 <div class="bg-teal-500 p-2 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                    </svg>
+                </div>
+                <h1 class="text-3xl md:text-4xl font-bold text-teal-600">好健康診所</h1>
+            </div>
+            <p class="text-lg text-gray-600 mt-2">關心您與家人的認知健康</p>
+        </header>
+
+        <main class="space-y-10">
+            <!-- Introduction Section -->
+            <section class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-2xl font-bold text-gray-700 mb-3">及早認識失智症，掌握預防關鍵</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    隨著年齡增長，您或您的家人是否偶爾會忘記事情？這份衛教單張整理了重要的衛教影片與資訊，幫助您了解什麼是失智症、如何透過健康的生活方式來預防或延緩認知功能下降，讓我們一起為大腦的健康把關。
+                </p>
+            </section>
+            
+            <!-- Section 1: Understanding Dementia -->
+            <section id="understanding-dementia">
+                <h2 class="text-2xl font-bold text-teal-700 mb-4 border-l-4 border-teal-500 pl-3">第一步：正確認識失智症</h2>
+                <p class="text-gray-600 mb-6">失智症並非正常老化，而是一種大腦功能衰退的疾病。透過以下影片，您可以對失智症有更清楚的了解，減少不必要的擔憂。</p>
+                <div class="space-y-6">
+                    <!-- Video 1 -->
+                    <div class="bg-white p-4 rounded-lg shadow-md">
+                        <h3 class="font-semibold text-lg mb-2">失智並不可怕, 可怕的是您不知道</h3>
+                        <div class="aspect-video rounded-md overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/ozOZelRVC7I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <!-- Video 2 -->
+                    <div class="bg-white p-4 rounded-lg shadow-md">
+                        <h3 class="font-semibold text-lg mb-2">長者健康整合式評估(ICOPE)【認知功能篇】</h3>
+                         <div class="aspect-video rounded-md overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/CB0aeb0qV2w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Prevention Strategies -->
+            <section id="prevention-strategies">
+                <h2 class="text-2xl font-bold text-teal-700 mb-4 border-l-4 border-teal-500 pl-3">第二步：積極預防與延緩</h2>
+                <p class="text-gray-600 mb-6">研究顯示，許多生活方式都能有效降低失智風險。觀看以下影片，學習如何在日常生活中實踐大腦保健策略。</p>
+                <div class="grid md:grid-cols-2 gap-6">
+                     <!-- Strategy Card -->
+                    <div class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                        <h3 class="font-semibold text-lg mb-2">預防及延緩失智, 從這做起!</h3>
+                        <div class="aspect-video rounded-md overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/Y8zuLMjGGKA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                     <!-- Strategy Card -->
+                    <div class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                        <h3 class="font-semibold text-lg mb-2">害怕失智找上門! 腦力遊戲大解密</h3>
+                        <div class="aspect-video rounded-md overflow-hidden">
+                             <iframe src="https://www.youtube.com/embed/uDdAS8ppgD4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                 <div class="bg-white p-6 mt-6 rounded-lg shadow-md">
+                    <h3 class="font-semibold text-xl mb-3 text-gray-700">您可以這樣做：</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-600">
+                        <li><span class="font-semibold">多動腦：</span> 閱讀、學習新知、玩益智遊戲。</li>
+                        <li><span class="font-semibold">多運動：</span> 每週規律運動，促進血液循環。</li>
+                        <li><span class="font-semibold">增加社交：</span> 多與親友互動，參加社區活動。</li>
+                        <li><span class="font-semibold">均衡飲食：</span> 攝取多樣化蔬果、魚類與堅果。</li>
+                        <li><span class="font-semibold">控制三高：</span> 定期追蹤血壓、血糖與血脂。</li>
+                        <li><span class="font-semibold">保護頭部：</span> 避免頭部外傷的風險。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section id="appointment" class="text-center bg-teal-500 text-white p-8 rounded-lg shadow-lg">
+                <h2 class="text-3xl font-bold mb-4">有任何疑慮或問題嗎？</h2>
+                <p class="mb-6 max-w-2xl mx-auto">若您或家人對認知狀況感到擔憂，或希望進行專業的ICOPE長者功能評估，歡迎預約門診諮詢。我們的專業團隊將為您提供詳細的評估與個人化的照護建議。</p>
+                <a href="https://forms.gle/LFyDZiF9mKeUtAVq9" target="_blank" class="inline-block bg-white text-teal-600 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-100 transition-colors duration-300 shadow-md">
+                    點此立即預約諮詢
+                </a>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 text-gray-500">
+            <p>&copy; 2025 好健康診所 版權所有</p>
+        </footer>
+    </div>
+
+</body>
+</html>
